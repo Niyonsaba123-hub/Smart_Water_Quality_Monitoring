@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+
+# Large datasets
+*.csv
+
+# Trained models
+models/*.pkl
