@@ -1,7 +1,8 @@
 streamlit==1.67.0
 pandas
 numpy
-scikit-learn
+scikit-learn==1.9.1
 matplotlib
 seaborn
 joblib
+huggingface-hub
